@@ -1,0 +1,6 @@
+{
+  "name": "Kafe Culture",
+  "description": "Specialty coffee, artisanal croissants, and all-day brunch in Ganesh Nagar, Jalgaon, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,132 @@
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.anim-load {
+  animation: heroFadeUp 0.55s var(--ease-expo-out) both;
+}
+
+.anim-load-delay-1 {
+  animation: heroFadeUp 0.55s var(--ease-expo-out) 80ms both;
+}
+
+.anim-load-delay-2 {
+  animation: heroFadeUp 0.55s var(--ease-expo-out) 160ms both;
+}
+
+@keyframes softEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.anim-soft-enter {
+  animation: softEnter 0.32s var(--ease-expo-out) both;
+}
+
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+.anim-float-slow {
+  animation: gentleFloat 7s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes drawContour {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.svg-draw-path {
+  stroke-dasharray: 2800;
+  stroke-dashoffset: 2800;
+  animation: drawContour 1.9s cubic-bezier(0.45, 0, 0.55, 1) 0.1s forwards;
+}
+
+@keyframes marqueeLoop {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 1.5rem;
+  padding-inline: 0.75rem;
+  animation: marqueeLoop 38s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .marquee-track,
+.marquee-wrapper:focus-within .marquee-track,
+.marquee-track.is-paused {
+  animation-play-state: paused;
+}
+
+.reveal-block {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition:
+    opacity 0.6s var(--ease-expo-out),
+    transform 0.6s var(--ease-expo-out);
+}
+
+.reveal-block.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-load,
+  .anim-load-delay-1,
+  .anim-load-delay-2,
+  .anim-soft-enter,
+  .anim-float-slow {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .svg-draw-path {
+    stroke-dashoffset: 0;
+    animation: none;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+
+  .marquee-wrapper {
+    overflow-x: auto;
+  }
+
+  .reveal-block {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,15 @@
+:root {
+  --kc-cream: #FBF5EE;
+  --kc-surface: #F1E3D3;
+  --kc-sand: #E8D0BD;
+  --kc-espresso: #25160F;
+  --kc-cocoa: #5E473B;
+  --kc-terracotta: #B8522D;
+  --kc-terracotta-dark: #9A4020;
+  --kc-olive: #5F6F4E;
+  --kc-amber: #D99B52;
+  --kc-white: #FFFFFF;
+  --header-speed: 0.4s;
+  --header-curve: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-expo-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
